@@ -1,0 +1,15 @@
+requests 
+python-dotenv 
+pydantic
+datasketch 
+langdetect 
+scikit-learn 
+joblib 
+pandas
+qdrant-client 
+sentence-transformers 
+fastembed 
+torch
+fastapi 
+uvicorn
+groq

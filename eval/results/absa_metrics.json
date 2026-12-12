@@ -1,0 +1,38 @@
+{
+  "overall_macro_f1": 0.4764,
+  "overall_cohen_kappa": 0.5752,
+  "n_eval": 90,
+  "per_aspect": {
+    "crowd": {
+      "macro_f1": 0.4582,
+      "cohen_kappa": 0.78
+    },
+    "cleanliness_maintenance": {
+      "macro_f1": 0.8453,
+      "cohen_kappa": 0.781
+    },
+    "tickets_queue": {
+      "macro_f1": 0.3676,
+      "cohen_kappa": 0.428
+    },
+    "guides_scams": {
+      "macro_f1": 0.3756,
+      "cohen_kappa": 0.5414
+    },
+    "accessibility": {
+      "macro_f1": 0.3078,
+      "cohen_kappa": 0.2229
+    },
+    "photography": {
+      "macro_f1": 0.4214,
+      "cohen_kappa": 0.6727
+    },
+    "value_for_money": {
+      "macro_f1": 0.5588,
+      "cohen_kappa": 0.6
+    }
+  },
+  "base_model": "xlm-roberta-base",
+  "eval_source": "silver_holdout_15pct",
+  "n_train": 510
+}

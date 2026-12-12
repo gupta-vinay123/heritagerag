@@ -1,0 +1,51 @@
+{
+  "generated_at": "2026-12-12T04:00:00+00:00",
+  "is_placeholder": true,
+  "configs": [
+    {
+      "config_id": "A",
+      "name": "Dense Baseline (bge-m3)",
+      "faithfulness": 0.68,
+      "answer_relevance": 0.72,
+      "citation_precision": 0.61,
+      "abstention_f1": 0.45,
+      "latency_ms": 420.0
+    },
+    {
+      "config_id": "B",
+      "name": "Hybrid (bge-m3 + BM25)",
+      "faithfulness": 0.74,
+      "answer_relevance": 0.77,
+      "citation_precision": 0.69,
+      "abstention_f1": 0.48,
+      "latency_ms": 465.0
+    },
+    {
+      "config_id": "C",
+      "name": "Hybrid + Reranker",
+      "faithfulness": 0.81,
+      "answer_relevance": 0.83,
+      "citation_precision": 0.78,
+      "abstention_f1": 0.52,
+      "latency_ms": 610.0
+    },
+    {
+      "config_id": "D",
+      "name": "Hybrid + Reranker + Recency",
+      "faithfulness": 0.84,
+      "answer_relevance": 0.85,
+      "citation_precision": 0.81,
+      "abstention_f1": 0.55,
+      "latency_ms": 625.0
+    },
+    {
+      "config_id": "E",
+      "name": "Full System (+ Abstention & Citation Check)",
+      "faithfulness": 0.89,
+      "answer_relevance": 0.86,
+      "citation_precision": 0.88,
+      "abstention_f1": 0.82,
+      "latency_ms": 670.0
+    }
+  ]
+}

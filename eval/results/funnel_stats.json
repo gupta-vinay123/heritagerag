@@ -1,0 +1,110 @@
+{
+  "stages": [
+    {
+      "stage": "0_raw_collected",
+      "total": 5898,
+      "by_site": {
+        "amber_fort": 689,
+        "ellora_caves": 571,
+        "hawa_mahal": 557,
+        "humayuns_tomb": 575,
+        "konark_sun_temple": 555,
+        "mysore_palace": 564,
+        "nahargarh_fort": 571,
+        "qutub_minar": 579,
+        "red_fort": 555,
+        "taj_mahal": 682
+      }
+    },
+    {
+      "stage": "1_deduplicated",
+      "total": 5594,
+      "by_site": {
+        "amber_fort": 664,
+        "ellora_caves": 538,
+        "hawa_mahal": 528,
+        "humayuns_tomb": 544,
+        "konark_sun_temple": 521,
+        "mysore_palace": 545,
+        "nahargarh_fort": 544,
+        "qutub_minar": 535,
+        "red_fort": 507,
+        "taj_mahal": 668
+      }
+    },
+    {
+      "stage": "2_length_junk_filtered",
+      "total": 4439,
+      "by_site": {
+        "amber_fort": 534,
+        "ellora_caves": 440,
+        "hawa_mahal": 399,
+        "humayuns_tomb": 417,
+        "konark_sun_temple": 398,
+        "mysore_palace": 440,
+        "nahargarh_fort": 426,
+        "qutub_minar": 423,
+        "red_fort": 391,
+        "taj_mahal": 571
+      }
+    },
+    {
+      "stage": "3_language_filtered",
+      "total": 4263,
+      "by_site": {
+        "amber_fort": 501,
+        "ellora_caves": 432,
+        "hawa_mahal": 374,
+        "humayuns_tomb": 397,
+        "konark_sun_temple": 396,
+        "mysore_palace": 432,
+        "nahargarh_fort": 413,
+        "qutub_minar": 399,
+        "red_fort": 373,
+        "taj_mahal": 546
+      }
+    },
+    {
+      "stage": "4_spam_filtered",
+      "total": 4255,
+      "by_site": {
+        "amber_fort": 500,
+        "ellora_caves": 431,
+        "hawa_mahal": 374,
+        "humayuns_tomb": 397,
+        "konark_sun_temple": 396,
+        "mysore_palace": 426,
+        "nahargarh_fort": 413,
+        "qutub_minar": 399,
+        "red_fort": 373,
+        "taj_mahal": 546
+      }
+    },
+    {
+      "stage": "5_offtopic_filtered",
+      "total": 4242,
+      "by_site": {
+        "amber_fort": 498,
+        "ellora_caves": 430,
+        "hawa_mahal": 373,
+        "humayuns_tomb": 396,
+        "konark_sun_temple": 396,
+        "mysore_palace": 425,
+        "nahargarh_fort": 410,
+        "qutub_minar": 398,
+        "red_fort": 371,
+        "taj_mahal": 545
+      }
+    }
+  ],
+  "final_language_dist": {
+    "en": 4077,
+    "hi-en": 117,
+    "hi": 48
+  },
+  "final_season_dist": {
+    "winter": 2169,
+    "monsoon": 1549,
+    "summer": 524
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "gold_set_size": 20,
+  "llm_provider": "openai_compat",
+  "llm_model": "openai/gpt-oss-20b ",
+  "stages": [
+    {
+      "stage": "B_naive_clean",
+      "n_questions": 20,
+      "recall_at_6": 0.1458,
+      "mrr_at_6": 0.3396,
+      "citation_validity": 0.7333,
+      "abstention_accuracy": 0.75,
+      "faithfulness": 0.92,
+      "answer_relevancy": 0.9625,
+      "avg_latency_ms": 6948.5
+    },
+    {
+      "stage": "C_hybrid_no_filter",
+      "n_questions": 20,
+      "recall_at_6": 0.1979,
+      "mrr_at_6": 0.3427,
+      "citation_validity": 0.8571,
+      "abstention_accuracy": 0.7,
+      "faithfulness": 0.9575,
+      "answer_relevancy": 0.94,
+      "avg_latency_ms": 8935.6
+    },
+    {
+      "stage": "D_hybrid_filtered",
+      "n_questions": 20,
+      "recall_at_6": 0.3021,
+      "mrr_at_6": 0.5854,
+      "citation_validity": 1.0,
+      "abstention_accuracy": 0.75,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.95,
+      "avg_latency_ms": 4348.9
+    },
+    {
+      "stage": "E_full_reranked",
+      "n_questions": 20,
+      "recall_at_6": 0.2083,
+      "mrr_at_6": 0.3958,
+      "citation_validity": 1.0,
+      "abstention_accuracy": 0.8,
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "avg_latency_ms": 21315.2
+    }
+  ]
+}
