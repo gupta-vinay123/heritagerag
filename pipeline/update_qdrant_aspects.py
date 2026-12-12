@@ -7,7 +7,7 @@ CLEAN_PATH = Path("data/interim/reviews_clean.jsonl")
 
 
 def main():
-    client = QdrantClient(url="http://localhost:6333")
+    client = QdrantClient(url="http://qdrant:6333")
 
     aspect_map = {}
     with open(CLEAN_PATH, "r", encoding="utf-8") as f:
