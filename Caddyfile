@@ -1,0 +1,3 @@
+20.244.17.43.sslip.io {
+    reverse_proxy backend:8000
+}
